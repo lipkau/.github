@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a change with an example of how you would use it.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe a specific task and where the current behavior gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like it to work?
+      description: An example of the input and desired result is helpful.

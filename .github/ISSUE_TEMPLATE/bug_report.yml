@@ -1,0 +1,25 @@
+name: Bug report
+description: Show how to reproduce a problem.
+body:
+  - type: markdown
+    attributes:
+      value: Remove secrets and personal information. For vulnerabilities, check the Security tab before posting.
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: Include a small example with sample data if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the exact error message if there was one.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Which release or commit are you using? Include relevant software or hardware versions.
