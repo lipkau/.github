@@ -1,6 +1,8 @@
 # Contributing
 
-Start with the project README for setup instructions. If you’re planning a change that affects how people use the project, open an issue first with a concrete example. Small fixes can go straight to a pull request.
+If the repository has its own `CONTRIBUTING.md`, follow it for development setup, builds, and tests.
+
+If you’re planning a change that affects how people use the project, open an issue first with a concrete example. Small fixes can go straight to a pull request.
 
 Keep the pull request focused on one change. For a bug fix, include a test that fails before the fix when practical. Update examples or instructions if the way to use the project changes.
 
